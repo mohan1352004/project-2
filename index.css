@@ -1,0 +1,58 @@
+.boxes{
+    width: 430px;
+    height: 320px;
+    margin: auto;
+    border-top:15px solid #00f0ff;
+    border-bottom:15px solid  #00f0ff;
+    border-top-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    position: relative;
+    top: 100px;
+    
+    
+}
+.one{
+    width: 150px;
+    height: 100px;
+    background-color:#ffaabe;
+    font-size: 20px;
+    position:absolute;
+    top: 50px;
+    right: 40px;
+    z-index: 3;
+      border-radius: 10px;
+
+    
+}
+.two{
+    width: 150px;
+    height: 100px;
+    background-color: #a2bffe;
+    font-size: 20px;
+    position: absolute;
+    top: 100px;
+    left:180px;
+    z-index: 2;
+      border-radius: 10px;
+     
+
+}
+.thrid{
+     width: 150px;
+    height: 100px;
+    background-color:#d4fb79;
+    font-size: 20px;
+    position: absolute;
+    top:160px;
+    left: 120px;
+    border-radius: 10px;
+     
+}
+p{
+    text-align: center;
+padding: auto;
+margin-top: 50px;
+font-family: Arial, sans-serif;
+font-weight: bold;
+}
+
